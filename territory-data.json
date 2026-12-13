@@ -1,0 +1,2397 @@
+{
+ "owner": "Sample rep",
+ "kick": "DACH · Sample territory · fictional companies",
+ "note": "Sample data: fictional companies and people, made up for a demo.",
+ "accounts": [
+  {
+   "url": "#acc-falkenried",
+   "Name": "Falkenried",
+   "Sector": "Industrial sensors",
+   "HQ": "Stuttgart, DE",
+   "Status": "Researched",
+   "Score": 95,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 25000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-falkenried-0",
+    "#lead-falkenried-1",
+    "#lead-falkenried-2",
+    "#lead-falkenried-3"
+   ],
+   "date:Trigger date:start": "2026-12-09",
+   "Trigger": "Falkenried appointed two Italian distributors for its machine sensors.",
+   "de": [
+    "Vertriebsgebiete in Italien",
+    "eine Gebietskarte für Direktvertrieb und Partner"
+   ],
+   "offer": "Machine sensors",
+   "decision": "who owns Italian accounts",
+   "risk": "Two distributors could bid for the same plants.",
+   "proof": "a territory worksheet for splitting direct and partner accounts",
+   "signals": [
+    {
+     "date": "2026-12-09",
+     "text": "Falkenried appointed two Italian distributors for its machine sensors.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "Falkenried published Italian installation guides.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    },
+    {
+     "date": "2026-12-04",
+     "text": "Falkenried opened a Milan repair desk.",
+     "source": "Company update",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Falkenried advertised a channel manager role.",
+     "source": "Company update",
+     "relevance": "Low"
+    },
+    {
+     "date": "2026-11-23",
+     "text": "Falkenried added Italian training dates.",
+     "source": "Company update",
+     "relevance": "Low"
+    },
+    {
+     "date": "2026-11-18",
+     "text": "Falkenried tested an installer portal.",
+     "source": "Company update",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm who owns Italian accounts."
+  },
+  {
+   "url": "#acc-tannwerk",
+   "Name": "Tannwerk",
+   "Sector": "Industrial sensors",
+   "HQ": "Graz, AT",
+   "Status": "Engaged",
+   "Score": 70,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 60000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-tannwerk-0",
+    "#lead-tannwerk-1"
+   ],
+   "date:Trigger date:start": "2026-12-08",
+   "Trigger": "Tannwerk opened a second plant to make temperature sensors for cold storage.",
+   "de": [
+    "Kapazitäten im neuen Werk",
+    "einen Kapazitätsplan nach Vertriebskanal"
+   ],
+   "offer": "Cold storage temperature sensors",
+   "decision": "how to allocate new capacity",
+   "risk": "Filling the plant through resellers could delay direct orders.",
+   "proof": "a capacity plan separating distributor and direct orders",
+   "signals": [
+    {
+     "date": "2026-12-08",
+     "text": "Tannwerk opened a second plant to make temperature sensors for cold storage.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-22",
+     "text": "Tannwerk added overnight calibration shifts.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm how to allocate new capacity."
+  },
+  {
+   "url": "#acc-solmara",
+   "Name": "Solmara",
+   "Sector": "Industrial sensors",
+   "HQ": "Freiburg im Breisgau, DE",
+   "Status": "Researched",
+   "Score": 70,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 40000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-solmara-0",
+    "#lead-solmara-1",
+    "#lead-solmara-2",
+    "#lead-solmara-3",
+    "#lead-solmara-4"
+   ],
+   "date:Trigger date:start": "2026-12-07",
+   "Trigger": "Solmara began a wireless sensor trial with three paper mills.",
+   "de": [
+    "die Auswahl weiterer Papierfabriken",
+    "eine Pilotbewertung für drei Standorte"
+   ],
+   "offer": "Wireless mill sensors",
+   "decision": "which mills qualify for rollout",
+   "risk": "Pilot results may depend on the age of each mill.",
+   "proof": "a three-site pilot scorecard for downtime and installation cost",
+   "signals": [
+    {
+     "date": "2026-12-07",
+     "text": "Solmara began a wireless sensor trial with three paper mills.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-30",
+     "text": "Solmara released a battery life report.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm which mills qualify for rollout."
+  },
+  {
+   "url": "#acc-meridian-vale",
+   "Name": "Meridian Vale",
+   "Sector": "Payments",
+   "HQ": "Frankfurt am Main, DE",
+   "Status": "Connected",
+   "Score": 95,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 40000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-meridian-vale-0",
+    "#lead-meridian-vale-1",
+    "#lead-meridian-vale-2",
+    "#lead-meridian-vale-3",
+    "#lead-meridian-vale-4"
+   ],
+   "date:Trigger date:start": "2026-12-04",
+   "Trigger": "Meridian Vale opened its payout reconciliation beta to marketplace operators.",
+   "de": [
+    "manuelle Auszahlungsprüfungen",
+    "eine Prüfliste für Teilauszahlungen und Erstattungen"
+   ],
+   "offer": "Marketplace payouts",
+   "decision": "which exceptions need manual review",
+   "risk": "New marketplaces can multiply the number of disputed payouts.",
+   "proof": "a reconciliation checklist for refunds and split payments",
+   "signals": [
+    {
+     "date": "2026-12-04",
+     "text": "Meridian Vale opened its payout reconciliation beta to marketplace operators.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "Meridian Vale published an integration guide.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    },
+    {
+     "date": "2026-11-15",
+     "text": "Meridian Vale invited sellers to test bulk refunds.",
+     "source": "Company update",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-14",
+     "text": "Meridian Vale added payout status alerts.",
+     "source": "Company update",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm which exceptions need manual review."
+  },
+  {
+   "url": "#acc-linden-quay",
+   "Name": "Linden Quay",
+   "Sector": "Payments",
+   "HQ": "Hamburg, DE",
+   "Status": "Connected",
+   "Score": 75,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 90000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-linden-quay-0",
+    "#lead-linden-quay-1",
+    "#lead-linden-quay-2"
+   ],
+   "date:Trigger date:start": "2026-12-03",
+   "Trigger": "Linden Quay appointed a commercial lead to expand its merchant payments business.",
+   "de": [
+    "die Händlerauswahl",
+    "eine Margenrechnung mit Supportkosten"
+   ],
+   "offer": "Merchant payment processing",
+   "decision": "which merchants to target first",
+   "risk": "Support costs can outweigh fees from small merchants.",
+   "proof": "a merchant margin model including support costs",
+   "signals": [
+    {
+     "date": "2026-12-03",
+     "text": "Linden Quay appointed a commercial lead to expand its merchant payments business.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "Linden Quay opened a merchant support desk.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm which merchants to target first."
+  },
+  {
+   "url": "#acc-cloudbarrow",
+   "Name": "Cloudbarrow",
+   "Sector": "Cloud software",
+   "HQ": "Berlin, DE",
+   "Status": "Researched",
+   "Score": 50,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 25000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-cloudbarrow-0",
+    "#lead-cloudbarrow-1",
+    "#lead-cloudbarrow-2"
+   ],
+   "date:Trigger date:start": "2026-12-01",
+   "Trigger": "Cloudbarrow raised funding to expand regional data storage.",
+   "de": [
+    "regionale Speicherstandorte",
+    "eine Rentabilitätsrechnung je Region"
+   ],
+   "offer": "Regional cloud storage",
+   "decision": "which regions justify investment",
+   "risk": "Regional demand may be too thin to recover fixed costs.",
+   "proof": "a regional break-even model for storage capacity",
+   "signals": [
+    {
+     "date": "2026-12-01",
+     "text": "Cloudbarrow raised funding to expand regional data storage.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-26",
+     "text": "Cloudbarrow listed two new hosting locations.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-25",
+     "text": "Cloudbarrow published regional usage figures.",
+     "source": "Company update",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm which regions justify investment."
+  },
+  {
+   "url": "#acc-bergtal-instruments",
+   "Name": "Bergtal Instruments",
+   "Sector": "Industrial sensors",
+   "HQ": "Innsbruck, AT",
+   "Status": "Engaged",
+   "Score": 75,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 8000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-bergtal-instruments-0",
+    "#lead-bergtal-instruments-1",
+    "#lead-bergtal-instruments-2",
+    "#lead-bergtal-instruments-3",
+    "#lead-bergtal-instruments-4"
+   ],
+   "date:Trigger date:start": "2026-11-25",
+   "Trigger": "Bergtal launched a smaller airflow meter for existing ventilation systems.",
+   "de": [
+    "die Nachrüstung von Gebäuden",
+    "einen Vergleich zweier Einbauszenarien"
+   ],
+   "offer": "Airflow meters",
+   "decision": "which buildings fit the retrofit",
+   "risk": "Older sites could require expensive installation work.",
+   "proof": "a retrofit checklist comparing two installation scenarios",
+   "signals": [
+    {
+     "date": "2026-11-25",
+     "text": "Bergtal launched a smaller airflow meter for existing ventilation systems.",
+     "source": "Company newsroom",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-14",
+     "text": "Bergtal Instruments certified a retrofit partner.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm which buildings fit the retrofit."
+  },
+  {
+   "url": "#acc-alder-ledger",
+   "Name": "Alder Ledger",
+   "Sector": "Payments",
+   "HQ": "Zürich, CH",
+   "Status": "Researched",
+   "Score": 50,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 140000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-alder-ledger-0",
+    "#lead-alder-ledger-1",
+    "#lead-alder-ledger-2",
+    "#lead-alder-ledger-3"
+   ],
+   "date:Trigger date:start": "2026-11-19",
+   "Trigger": "Alder Ledger signed two partners for its reconciliation product.",
+   "de": [
+    "die Auswahl von Partnerprojekten",
+    "eine Partnerbewertung nach Einführungskosten"
+   ],
+   "offer": "Payment reconciliation software",
+   "decision": "how partners qualify deals",
+   "risk": "Partners may refer high-volume accounts with little margin.",
+   "proof": "a partner scorecard weighted by implementation cost",
+   "signals": [
+    {
+     "date": "2026-11-19",
+     "text": "Alder Ledger signed two partners for its reconciliation product.",
+     "source": "Company newsroom",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-14",
+     "text": "Alder Ledger added a partner training course.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm how partners qualify deals."
+  },
+  {
+   "url": "#acc-orbital-fern",
+   "Name": "Orbital Fern",
+   "Sector": "Cloud software",
+   "HQ": "Munich, DE",
+   "Status": "Engaged",
+   "Score": 60,
+   "Org signals": [
+    "Trigger"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 12000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-orbital-fern-0",
+    "#lead-orbital-fern-1",
+    "#lead-orbital-fern-2",
+    "#lead-orbital-fern-3",
+    "#lead-orbital-fern-4"
+   ],
+   "date:Trigger date:start": "2026-11-16",
+   "Trigger": "Orbital Fern named a new chief product officer.",
+   "de": [
+    "die nächste Produktversion",
+    "eine Gegenüberstellung von Bestandskundenrisiken und Neugeschäft"
+   ],
+   "offer": "Cloud workflow software",
+   "decision": "what the next release should prioritise",
+   "risk": "Current customers and new buyers may want different features.",
+   "proof": "a roadmap comparing renewal risks with new sales",
+   "signals": [
+    {
+     "date": "2026-11-16",
+     "text": "Orbital Fern named a new chief product officer.",
+     "source": "Company newsroom",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-14",
+     "text": "Orbital Fern opened a product advisory council.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm what the next release should prioritise."
+  },
+  {
+   "url": "#acc-vellmark",
+   "Name": "Vellmark",
+   "Sector": "Industrial sensors",
+   "HQ": "Nuremberg, DE",
+   "Status": "Meeting",
+   "Score": 40,
+   "Org signals": [],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 40000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-vellmark-0",
+    "#lead-vellmark-1"
+   ],
+   "de": [
+    "Miete oder Kauf",
+    "einen Mietkostenvergleich für drei Werksgrößen"
+   ],
+   "offer": "Vibration sensors",
+   "decision": "when rental beats purchase",
+   "risk": "Rental could open smaller sites but raise service costs.",
+   "proof": "a rental cost comparison for three plant sizes",
+   "signals": [
+    {
+     "date": "2026-12-06",
+     "text": "Vellmark launched a monitoring kit for small factories.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Vellmark listed its first rental option.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm when rental beats purchase."
+  },
+  {
+   "url": "#acc-aster-wave",
+   "Name": "Aster Wave",
+   "Sector": "Cloud software",
+   "HQ": "Leipzig, DE",
+   "Status": "Engaged",
+   "Score": 40,
+   "Org signals": [],
+   "Prospect signals": [
+    "New to role"
+   ],
+   "Revenue*": 140000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-aster-wave-0",
+    "#lead-aster-wave-1",
+    "#lead-aster-wave-2",
+    "#lead-aster-wave-3",
+    "#lead-aster-wave-4"
+   ],
+   "de": [
+    "Ausgabenlimits",
+    "eine Simulation für drei Vertragsgrenzen"
+   ],
+   "offer": "Cloud cost management",
+   "decision": "where to set spend limits",
+   "risk": "Seasonal customers may resist an annual minimum.",
+   "proof": "a usage model testing three contract thresholds",
+   "signals": [
+    {
+     "date": "2026-12-13",
+     "text": "Aster Wave introduced annual spend commitments.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-25",
+     "text": "Aster Wave added usage alerts.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm where to set spend limits."
+  },
+  {
+   "url": "#acc-coppergrain",
+   "Name": "Coppergrain",
+   "Sector": "Payments",
+   "HQ": "Vienna, AT",
+   "Status": "Engaged",
+   "Score": 35,
+   "Org signals": [],
+   "Prospect signals": [],
+   "Revenue*": 40000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-coppergrain-0",
+    "#lead-coppergrain-1"
+   ],
+   "de": [
+    "schnellere Auszahlungen",
+    "eine Liquiditätsplanung nach Auszahlungstermin"
+   ],
+   "offer": "Card processing",
+   "decision": "who should get faster payouts",
+   "risk": "Early settlement may increase working capital needs.",
+   "proof": "a worksheet comparing settlement timing and cash needs",
+   "signals": [
+    {
+     "date": "2026-12-02",
+     "text": "Coppergrain added same-day settlement.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-24",
+     "text": "Coppergrain published cutoff times for retailers.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm who should get faster payouts."
+  },
+  {
+   "url": "#acc-eider-cloud",
+   "Name": "Eider Cloud",
+   "Sector": "Cloud software",
+   "HQ": "Cologne, DE",
+   "Status": "Engaged",
+   "Score": 50,
+   "Org signals": [],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 140000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-eider-cloud-0",
+    "#lead-eider-cloud-1",
+    "#lead-eider-cloud-2",
+    "#lead-eider-cloud-3",
+    "#lead-eider-cloud-4"
+   ],
+   "de": [
+    "Wiederherstellungszeiten",
+    "einen Testplan für zwei Systemklassen"
+   ],
+   "offer": "Cloud backup",
+   "decision": "which recovery targets buyers value",
+   "risk": "Fast restores could carry a premium only for critical workloads.",
+   "proof": "a recovery test plan for two workload classes",
+   "signals": [
+    {
+     "date": "2026-12-05",
+     "text": "Eider Cloud opened a partner recovery lab.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-23",
+     "text": "Eider Cloud added restore testing.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm which recovery targets buyers value."
+  },
+  {
+   "url": "#acc-elmbridge-instruments",
+   "Name": "Elmbridge Instruments",
+   "Sector": "Industrial sensors",
+   "HQ": "Karlsruhe, DE",
+   "Status": "Engaged",
+   "Score": 65,
+   "Org signals": [
+    "Open roles"
+   ],
+   "Prospect signals": [
+    "New to role"
+   ],
+   "Revenue*": 8000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-elmbridge-instruments-0",
+    "#lead-elmbridge-instruments-1"
+   ],
+   "de": [
+    "Wassereinsparungen",
+    "ein Prüfprotokoll für Lecks und Fehlalarme"
+   ],
+   "offer": "Water pressure sensors",
+   "decision": "how to measure water savings",
+   "risk": "False alerts can erase savings through unnecessary visits.",
+   "proof": "a pilot tracker for leaks and false alarms",
+   "signals": [
+    {
+     "date": "2026-12-06",
+     "text": "Elmbridge Instruments began a leak detection pilot.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-25",
+     "text": "Elmbridge Instruments installed a municipal test network.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm how to measure water savings."
+  },
+  {
+   "url": "#acc-everfold",
+   "Name": "Everfold",
+   "Sector": "Payments",
+   "HQ": "Düsseldorf, DE",
+   "Status": "Engaged",
+   "Score": 60,
+   "Org signals": [],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 8000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-everfold-0"
+   ],
+   "de": [
+    "strittige Rechnungen",
+    "einen Eskalationsplan für offene Streitfälle"
+   ],
+   "offer": "Invoice payments",
+   "decision": "who handles disputed invoices",
+   "risk": "Automated reminders could reach buyers with open disputes.",
+   "proof": "a sample escalation path for disputed invoices",
+   "signals": [
+    {
+     "date": "2026-12-07",
+     "text": "Everfold added automated reminders.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-15",
+     "text": "Everfold launched a dispute inbox.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm who handles disputed invoices."
+  },
+  {
+   "url": "#acc-grey-sable",
+   "Name": "Grey Sable",
+   "Sector": "Cloud software",
+   "HQ": "Basel, CH",
+   "Status": "Researched",
+   "Score": 40,
+   "Org signals": [
+    "Open roles"
+   ],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 18000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-grey-sable-0",
+    "#lead-grey-sable-1"
+   ],
+   "de": [
+    "automatische Zugriffsprüfungen",
+    "eine Prüfliste für Standardfälle und Ausnahmen"
+   ],
+   "offer": "Cloud access software",
+   "decision": "which reviews to automate",
+   "risk": "Manual exceptions may remain the main source of delays.",
+   "proof": "a review checklist separating standard and exceptional access",
+   "signals": [
+    {
+     "date": "2026-12-01",
+     "text": "Grey Sable opened its access review beta.",
+     "source": "Company newsroom",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-21",
+     "text": "Grey Sable added audit exports.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm which reviews to automate."
+  },
+  {
+   "url": "#acc-kernmoor",
+   "Name": "Kernmoor",
+   "Sector": "Industrial sensors",
+   "HQ": "Dresden, DE",
+   "Status": "Connected",
+   "Score": 55,
+   "Org signals": [
+    "Multiple bullseyes"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 18000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-kernmoor-0"
+   ],
+   "de": [
+    "die Fehlererkennung",
+    "eine Testmatrix für Tempo und Genauigkeit"
+   ],
+   "offer": "Factory vision sensors",
+   "decision": "which defects require inspection",
+   "risk": "Faster inspection might increase false rejects.",
+   "proof": "a test matrix for inspection speed and accuracy",
+   "signals": [
+    {
+     "date": "2026-12-13",
+     "text": "Kernmoor introduced a camera inspection line.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Kernmoor published defect detection results.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "Kernmoor announced a factory open day.",
+     "source": "Company update",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm which defects require inspection."
+  },
+  {
+   "url": "#acc-larkglass",
+   "Name": "Larkglass",
+   "Sector": "Payments",
+   "HQ": "Munich, DE",
+   "Status": "Meeting",
+   "Score": 55,
+   "Org signals": [],
+   "Prospect signals": [
+    "New to role"
+   ],
+   "Revenue*": 140000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-larkglass-0",
+    "#lead-larkglass-1",
+    "#lead-larkglass-2",
+    "#lead-larkglass-3"
+   ],
+   "de": [
+    "Integrationskosten",
+    "eine Kostenaufteilung nach Anpassungsbedarf"
+   ],
+   "offer": "Retail checkout software",
+   "decision": "who funds integration work",
+   "risk": "Custom checkout work can delay repeat deployments.",
+   "proof": "a cost split for standard and custom rollouts",
+   "signals": [
+    {
+     "date": "2026-12-08",
+     "text": "Larkglass signed a retail integrator.",
+     "source": "Company newsroom",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-19",
+     "text": "Larkglass opened a sandbox for retailers.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm who funds integration work."
+  },
+  {
+   "url": "#acc-meadowbyte",
+   "Name": "Meadowbyte",
+   "Sector": "Cloud software",
+   "HQ": "Hannover, DE",
+   "Status": "Meeting",
+   "Score": 60,
+   "Org signals": [],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 8000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-meadowbyte-0"
+   ],
+   "de": [
+    "die Tarifumstellung",
+    "einen Tarifvergleich für zwei Nutzungsprofile"
+   ],
+   "offer": "Cloud planning software",
+   "decision": "which customers should migrate first",
+   "risk": "Light users could pay less after migration.",
+   "proof": "a migration model for light and heavy users",
+   "signals": [
+    {
+     "date": "2026-11-25",
+     "text": "Meadowbyte introduced metered pricing.",
+     "source": "Company newsroom",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-18",
+     "text": "Meadowbyte published a usage calculator.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm which customers should migrate first."
+  },
+  {
+   "url": "#acc-norden-reed",
+   "Name": "Norden Reed",
+   "Sector": "Industrial sensors",
+   "HQ": "Bremen, DE",
+   "Status": "Researched",
+   "Score": 60,
+   "Org signals": [],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 12000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-norden-reed-0",
+    "#lead-norden-reed-1",
+    "#lead-norden-reed-2"
+   ],
+   "de": [
+    "Kalibrierungspreise",
+    "eine Margenrechnung für zwei Wartungsintervalle"
+   ],
+   "offer": "Humidity sensors",
+   "decision": "how to price calibration",
+   "risk": "A longer service interval could reduce recurring revenue.",
+   "proof": "a service margin model for two calibration intervals",
+   "signals": [
+    {
+     "date": "2026-12-09",
+     "text": "Norden Reed released a self-calibrating probe.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-21",
+     "text": "Norden Reed extended its service interval.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm how to price calibration."
+  },
+  {
+   "url": "#acc-redpeak-sensors",
+   "Name": "Redpeak Sensors",
+   "Sector": "Industrial sensors",
+   "HQ": "Linz, AT",
+   "Status": "Researched",
+   "Score": 30,
+   "Org signals": [
+    "Open roles"
+   ],
+   "Prospect signals": [],
+   "Revenue*": 60000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-redpeak-sensors-0",
+    "#lead-redpeak-sensors-1",
+    "#lead-redpeak-sensors-2",
+    "#lead-redpeak-sensors-3",
+    "#lead-redpeak-sensors-4"
+   ],
+   "de": [
+    "Servicepakete",
+    "eine Supportkostenanalyse nach Standortgröße"
+   ],
+   "offer": "Industrial gas sensors",
+   "decision": "how to bundle support",
+   "risk": "Support calls may concentrate among the smallest sites.",
+   "proof": "a support cost breakdown by site size",
+   "signals": [
+    {
+     "date": "2026-11-27",
+     "text": "Redpeak Sensors added a remote monitoring plan.",
+     "source": "Company newsroom",
+     "relevance": "Medium"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "Redpeak Sensors opened a service centre.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm how to bundle support."
+  },
+  {
+   "url": "#acc-silver-heath",
+   "Name": "Silver Heath",
+   "Sector": "Payments",
+   "HQ": "Amsterdam, NL",
+   "Status": "Researched",
+   "Score": 80,
+   "Org signals": [
+    "Multiple bullseyes"
+   ],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 8000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-silver-heath-0",
+    "#lead-silver-heath-1"
+   ],
+   "de": [
+    "die Fallprüfung",
+    "einen Vergleich von Fehlalarmen und Wartezeiten"
+   ],
+   "offer": "Payment screening",
+   "decision": "which cases deserve escalation",
+   "risk": "Too many flags can slow down legitimate payouts.",
+   "proof": "a review model comparing false positives and queue time",
+   "signals": [
+    {
+     "date": "2026-12-01",
+     "text": "Silver Heath launched a merchant review queue.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "Silver Heath added transaction filters.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm which cases deserve escalation."
+  },
+  {
+   "url": "#acc-thistle-apps",
+   "Name": "Thistle Apps",
+   "Sector": "Cloud software",
+   "HQ": "Copenhagen, DK",
+   "Status": "R-stage",
+   "Score": 20,
+   "Org signals": [],
+   "Prospect signals": [],
+   "Revenue*": 18000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-thistle-apps-0",
+    "#lead-thistle-apps-1"
+   ],
+   "de": [
+    "Teamlizenzen",
+    "einen Lizenzvergleich für zwei Nutzungsprofile"
+   ],
+   "offer": "Cloud scheduling software",
+   "decision": "which teams need paid seats",
+   "risk": "Occasional users could make seat pricing hard to defend.",
+   "proof": "a licence comparison for full and occasional users",
+   "signals": [
+    {
+     "date": "2026-11-28",
+     "text": "Thistle Apps introduced team licences.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-19",
+     "text": "Thistle Apps released shared calendars.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm which teams need paid seats."
+  },
+  {
+   "url": "#acc-valebrook",
+   "Name": "Valebrook",
+   "Sector": "Industrial sensors",
+   "HQ": "Augsburg, DE",
+   "Status": "Engaged",
+   "Score": 15,
+   "Org signals": [],
+   "Prospect signals": [],
+   "Revenue*": 90000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-valebrook-0",
+    "#lead-valebrook-1",
+    "#lead-valebrook-2"
+   ],
+   "de": [
+    "weitere Montagestandorte",
+    "einen Vergleich der Montagezeiten je Standort"
+   ],
+   "offer": "Packaging line sensors",
+   "decision": "which sites can scale",
+   "risk": "Custom fitting may consume the margin on smaller sites.",
+   "proof": "a rollout worksheet comparing fitting time by site",
+   "signals": [
+    {
+     "date": "2026-12-04",
+     "text": "Valebrook began a packaging line trial.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-16",
+     "text": "Valebrook added an installation partner.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm which sites can scale."
+  },
+  {
+   "url": "#acc-verdant-kite",
+   "Name": "Verdant Kite",
+   "Sector": "Payments",
+   "HQ": "Bern, CH",
+   "Status": "Disqualified",
+   "Score": 65,
+   "Org signals": [],
+   "Prospect signals": [
+    "Primary bullseye"
+   ],
+   "Revenue*": 140000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-verdant-kite-0"
+   ],
+   "de": [
+    "Rechnungsoptionen",
+    "einen Ablauf für den Rechnungsabgleich"
+   ],
+   "offer": "Digital payments",
+   "decision": "which buyers need invoicing",
+   "risk": "Manual reconciliation may offset the adoption benefit.",
+   "proof": "a sample invoice matching workflow",
+   "signals": [
+    {
+     "date": "2026-11-29",
+     "text": "Verdant Kite added an invoicing option.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "Verdant Kite tested invoice links.",
+     "source": "Product bulletin",
+     "relevance": "Medium"
+    }
+   ],
+   "Next step": "Confirm which buyers need invoicing."
+  },
+  {
+   "url": "#acc-wrenbank",
+   "Name": "Wrenbank",
+   "Sector": "Industrial sensors",
+   "HQ": "",
+   "Status": "Researched",
+   "Score": 55,
+   "Org signals": [],
+   "Prospect signals": [
+    "New to role"
+   ],
+   "Revenue*": 60000000,
+   "date:Researched on:start": "2026-11-20",
+   "All leads": [
+    "#lead-wrenbank-0",
+    "#lead-wrenbank-1",
+    "#lead-wrenbank-2",
+    "#lead-wrenbank-3",
+    "#lead-wrenbank-4"
+   ],
+   "de": [
+    "die Platzierung der Lesegeräte",
+    "einen Aufstellplan für zwei Lagergrundrisse"
+   ],
+   "offer": "Warehouse sensors",
+   "decision": "where to deploy readers",
+   "risk": "Blind spots could require more hardware than budgeted.",
+   "proof": "a reader placement plan comparing two warehouse layouts",
+   "signals": [
+    {
+     "date": "2026-12-07",
+     "text": "Wrenbank introduced pallet tracking.",
+     "source": "Company newsroom",
+     "relevance": "High"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Wrenbank added handheld scanner support.",
+     "source": "Product bulletin",
+     "relevance": "Low"
+    }
+   ],
+   "Next step": "Confirm where to deploy readers."
+  }
+ ],
+ "leads": [
+  {
+   "url": "#lead-falkenried-0",
+   "Lead": "Mara Brenner",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [],
+   "Company": [
+    "#acc-falkenried"
+   ]
+  },
+  {
+   "url": "#lead-falkenried-1",
+   "Lead": "Sofia Seidel",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Engaged",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-falkenried"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-falkenried-2",
+   "Lead": "Hanna Lorenz",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "DNC",
+   "Outcome": [
+    "DNC"
+   ],
+   "Company": [
+    "#acc-falkenried"
+   ],
+   "date:Last call:start": "2026-12-04"
+  },
+  {
+   "url": "#lead-falkenried-3",
+   "Lead": "Paul Engel",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-falkenried"
+   ],
+   "date:Last call:start": "2026-12-07"
+  },
+  {
+   "url": "#lead-tannwerk-0",
+   "Lead": "Paul Seidel",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-tannwerk"
+   ],
+   "date:Last call:start": "2026-12-09"
+  },
+  {
+   "url": "#lead-tannwerk-1",
+   "Lead": "Elena Vogt",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Engaged",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-tannwerk"
+   ],
+   "date:Last call:start": "2026-12-03",
+   "Track 2": "<b>HOLD until channel permission is confirmed</b>"
+  },
+  {
+   "url": "#lead-solmara-0",
+   "Lead": "Lina Kessler",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [],
+   "Company": [
+    "#acc-solmara"
+   ]
+  },
+  {
+   "url": "#lead-solmara-1",
+   "Lead": "David Arnold",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-solmara"
+   ]
+  },
+  {
+   "url": "#lead-solmara-2",
+   "Lead": "Moritz Albrecht",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-solmara"
+   ]
+  },
+  {
+   "url": "#lead-solmara-3",
+   "Lead": "Greta Wolff",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-solmara"
+   ],
+   "date:Last call:start": "2026-12-05"
+  },
+  {
+   "url": "#lead-solmara-4",
+   "Lead": "Paula Kuhn",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-solmara"
+   ]
+  },
+  {
+   "url": "#lead-meridian-vale-0",
+   "Lead": "Paula Roth",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [],
+   "Company": [
+    "#acc-meridian-vale"
+   ]
+  },
+  {
+   "url": "#lead-meridian-vale-1",
+   "Lead": "Moritz Frank",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Contacted",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-meridian-vale"
+   ],
+   "date:Last call:start": "2026-12-10"
+  },
+  {
+   "url": "#lead-meridian-vale-2",
+   "Lead": "Clara Brandt",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-meridian-vale"
+   ],
+   "date:Last call:start": "2026-12-07"
+  },
+  {
+   "url": "#lead-meridian-vale-3",
+   "Lead": "Marie Hartmann",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-meridian-vale"
+   ]
+  },
+  {
+   "url": "#lead-meridian-vale-4",
+   "Lead": "Ida Graf",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-meridian-vale"
+   ]
+  },
+  {
+   "url": "#lead-linden-quay-0",
+   "Lead": "Paul Hartmann",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-linden-quay"
+   ],
+   "date:Last call:start": "2026-12-07"
+  },
+  {
+   "url": "#lead-linden-quay-1",
+   "Lead": "Ida Frank",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Engaged",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-linden-quay"
+   ],
+   "date:Last call:start": "2026-12-05"
+  },
+  {
+   "url": "#lead-linden-quay-2",
+   "Lead": "Emil Engel",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-linden-quay"
+   ],
+   "date:Last call:start": "2026-12-10"
+  },
+  {
+   "url": "#lead-cloudbarrow-0",
+   "Lead": "Moritz Kuhn",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-cloudbarrow"
+   ]
+  },
+  {
+   "url": "#lead-cloudbarrow-1",
+   "Lead": "Noah Hartmann",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-cloudbarrow"
+   ]
+  },
+  {
+   "url": "#lead-cloudbarrow-2",
+   "Lead": "Marie Arnold",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-cloudbarrow"
+   ],
+   "date:Last call:start": "2026-12-03"
+  },
+  {
+   "url": "#lead-bergtal-instruments-0",
+   "Lead": "Noah Winter",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Ready",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-bergtal-instruments"
+   ],
+   "date:Last call:start": "2026-12-04"
+  },
+  {
+   "url": "#lead-bergtal-instruments-1",
+   "Lead": "Sofia Seidel",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-bergtal-instruments"
+   ],
+   "date:Last call:start": "2026-12-08"
+  },
+  {
+   "url": "#lead-bergtal-instruments-2",
+   "Lead": "Hanna Kuhn",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Engaged",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-bergtal-instruments"
+   ],
+   "date:Last call:start": "2026-12-11"
+  },
+  {
+   "url": "#lead-bergtal-instruments-3",
+   "Lead": "Greta Kuhn",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-bergtal-instruments"
+   ],
+   "date:Last call:start": "2026-12-09"
+  },
+  {
+   "url": "#lead-bergtal-instruments-4",
+   "Lead": "Jonas Frank",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-bergtal-instruments"
+   ],
+   "date:Last call:start": "2026-12-10"
+  },
+  {
+   "url": "#lead-alder-ledger-0",
+   "Lead": "Felix Brenner",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-alder-ledger"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-alder-ledger-1",
+   "Lead": "Nina Sommer",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-alder-ledger"
+   ],
+   "date:Last call:start": "2026-12-11"
+  },
+  {
+   "url": "#lead-alder-ledger-2",
+   "Lead": "Moritz Winter",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-alder-ledger"
+   ]
+  },
+  {
+   "url": "#lead-alder-ledger-3",
+   "Lead": "Lea Busch",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-alder-ledger"
+   ],
+   "date:Last call:start": "2026-12-09"
+  },
+  {
+   "url": "#lead-orbital-fern-0",
+   "Lead": "Simon Brandt",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-orbital-fern"
+   ]
+  },
+  {
+   "url": "#lead-orbital-fern-1",
+   "Lead": "Paula Graf",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-orbital-fern"
+   ],
+   "date:Last call:start": "2026-12-07"
+  },
+  {
+   "url": "#lead-orbital-fern-2",
+   "Lead": "Paul Arnold",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Ready",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-orbital-fern"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-orbital-fern-3",
+   "Lead": "Tobias Lindner",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-orbital-fern"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-orbital-fern-4",
+   "Lead": "Lukas Frank",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Ready",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-orbital-fern"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-vellmark-0",
+   "Lead": "Clara Hartmann",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-vellmark"
+   ],
+   "date:Last call:start": "2026-12-07"
+  },
+  {
+   "url": "#lead-vellmark-1",
+   "Lead": "Moritz Kessler",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Ready",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-vellmark"
+   ],
+   "date:Last call:start": "2026-12-08"
+  },
+  {
+   "url": "#lead-aster-wave-0",
+   "Lead": "Jan Sommer",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-aster-wave"
+   ],
+   "date:Last call:start": "2026-12-06"
+  },
+  {
+   "url": "#lead-aster-wave-1",
+   "Lead": "Simon Seidel",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-aster-wave"
+   ]
+  },
+  {
+   "url": "#lead-aster-wave-2",
+   "Lead": "Lea Engel",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-aster-wave"
+   ],
+   "date:Last call:start": "2026-12-09"
+  },
+  {
+   "url": "#lead-aster-wave-3",
+   "Lead": "Moritz Engel",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-aster-wave"
+   ],
+   "date:Last call:start": "2026-12-08"
+  },
+  {
+   "url": "#lead-aster-wave-4",
+   "Lead": "David Kuhn",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Ready",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-aster-wave"
+   ],
+   "date:Last call:start": "2026-12-08"
+  },
+  {
+   "url": "#lead-coppergrain-0",
+   "Lead": "Felix Wolff",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [],
+   "Company": [
+    "#acc-coppergrain"
+   ]
+  },
+  {
+   "url": "#lead-coppergrain-1",
+   "Lead": "Sofia Graf",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-coppergrain"
+   ]
+  },
+  {
+   "url": "#lead-eider-cloud-0",
+   "Lead": "Emil Albrecht",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-eider-cloud"
+   ],
+   "date:Last call:start": "2026-12-06"
+  },
+  {
+   "url": "#lead-eider-cloud-1",
+   "Lead": "Clara Sommer",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-eider-cloud"
+   ],
+   "date:Last call:start": "2026-12-05"
+  },
+  {
+   "url": "#lead-eider-cloud-2",
+   "Lead": "Sofia Kessler",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [],
+   "Company": [
+    "#acc-eider-cloud"
+   ]
+  },
+  {
+   "url": "#lead-eider-cloud-3",
+   "Lead": "Tobias Wolff",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-eider-cloud"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-eider-cloud-4",
+   "Lead": "Noah Brenner",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-eider-cloud"
+   ],
+   "date:Last call:start": "2026-12-11"
+  },
+  {
+   "url": "#lead-elmbridge-instruments-0",
+   "Lead": "Ida Roth",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-elmbridge-instruments"
+   ]
+  },
+  {
+   "url": "#lead-elmbridge-instruments-1",
+   "Lead": "Ben Frank",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Engaged",
+   "Outcome": [],
+   "Company": [
+    "#acc-elmbridge-instruments"
+   ]
+  },
+  {
+   "url": "#lead-everfold-0",
+   "Lead": "Marie Kuhn",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Engaged",
+   "Outcome": [],
+   "Company": [
+    "#acc-everfold"
+   ]
+  },
+  {
+   "url": "#lead-grey-sable-0",
+   "Lead": "Lukas Brenner",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-grey-sable"
+   ],
+   "date:Last call:start": "2026-12-08"
+  },
+  {
+   "url": "#lead-grey-sable-1",
+   "Lead": "Greta Engel",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Ready",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-grey-sable"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-kernmoor-0",
+   "Lead": "Felix Albrecht",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Engaged",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-kernmoor"
+   ],
+   "date:Last call:start": "2026-12-07"
+  },
+  {
+   "url": "#lead-larkglass-0",
+   "Lead": "Jonas Brandt",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-larkglass"
+   ]
+  },
+  {
+   "url": "#lead-larkglass-1",
+   "Lead": "Sofia Wolff",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-larkglass"
+   ]
+  },
+  {
+   "url": "#lead-larkglass-2",
+   "Lead": "Simon Brandt",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-larkglass"
+   ],
+   "date:Last call:start": "2026-12-09"
+  },
+  {
+   "url": "#lead-larkglass-3",
+   "Lead": "Elena Brenner",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-larkglass"
+   ],
+   "date:Last call:start": "2026-12-05"
+  },
+  {
+   "url": "#lead-meadowbyte-0",
+   "Lead": "Felix Kessler",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Ready",
+   "Outcome": [],
+   "Company": [
+    "#acc-meadowbyte"
+   ]
+  },
+  {
+   "url": "#lead-norden-reed-0",
+   "Lead": "Ben Winter",
+   "Role": [
+    "CTO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-norden-reed"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-norden-reed-1",
+   "Lead": "Mara Lorenz",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "N/A",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-norden-reed"
+   ],
+   "date:Last call:start": "2026-12-04"
+  },
+  {
+   "url": "#lead-norden-reed-2",
+   "Lead": "David Wolff",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-norden-reed"
+   ]
+  },
+  {
+   "url": "#lead-redpeak-sensors-0",
+   "Lead": "Paul Kuhn",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-redpeak-sensors"
+   ],
+   "date:Last call:start": "2026-12-04"
+  },
+  {
+   "url": "#lead-redpeak-sensors-1",
+   "Lead": "Mara Roth",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "N/A",
+   "Outcome": [],
+   "Company": [
+    "#acc-redpeak-sensors"
+   ]
+  },
+  {
+   "url": "#lead-redpeak-sensors-2",
+   "Lead": "Lea Kessler",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [],
+   "Company": [
+    "#acc-redpeak-sensors"
+   ]
+  },
+  {
+   "url": "#lead-redpeak-sensors-3",
+   "Lead": "Simon Albrecht",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "N/A",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-redpeak-sensors"
+   ],
+   "date:Last call:start": "2026-12-07"
+  },
+  {
+   "url": "#lead-redpeak-sensors-4",
+   "Lead": "David Busch",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-redpeak-sensors"
+   ]
+  },
+  {
+   "url": "#lead-silver-heath-0",
+   "Lead": "Felix Sommer",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-silver-heath"
+   ]
+  },
+  {
+   "url": "#lead-silver-heath-1",
+   "Lead": "Lukas Lorenz",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "No answer"
+   ],
+   "Company": [
+    "#acc-silver-heath"
+   ],
+   "date:Last call:start": "2026-12-03"
+  },
+  {
+   "url": "#lead-thistle-apps-0",
+   "Lead": "Jan Sommer",
+   "Role": [
+    "Director"
+   ],
+   "Bullseye": "Other",
+   "Status": "Ready",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-thistle-apps"
+   ],
+   "date:Last call:start": "2026-12-05"
+  },
+  {
+   "url": "#lead-thistle-apps-1",
+   "Lead": "Felix Sommer",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-thistle-apps"
+   ],
+   "date:Last call:start": "2026-12-02"
+  },
+  {
+   "url": "#lead-valebrook-0",
+   "Lead": "Hanna Vogt",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "Try again"
+   ],
+   "Company": [
+    "#acc-valebrook"
+   ],
+   "date:Last call:start": "2026-12-05"
+  },
+  {
+   "url": "#lead-valebrook-1",
+   "Lead": "Hanna Lindner",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Engaged",
+   "Outcome": [],
+   "Company": [
+    "#acc-valebrook"
+   ]
+  },
+  {
+   "url": "#lead-valebrook-2",
+   "Lead": "Felix Roth",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Engaged",
+   "Outcome": [],
+   "Company": [
+    "#acc-valebrook"
+   ]
+  },
+  {
+   "url": "#lead-verdant-kite-0",
+   "Lead": "Elena Engel",
+   "Role": [
+    "CEO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-verdant-kite"
+   ]
+  },
+  {
+   "url": "#lead-wrenbank-0",
+   "Lead": "Felix Albrecht",
+   "Role": [
+    "Channel Director"
+   ],
+   "Bullseye": "Power",
+   "Status": "Ready",
+   "Outcome": [
+    "Voicemail"
+   ],
+   "Company": [
+    "#acc-wrenbank"
+   ],
+   "date:Last call:start": "2026-12-10"
+  },
+  {
+   "url": "#lead-wrenbank-1",
+   "Lead": "Greta Wolff",
+   "Role": [
+    "Head of Sales"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Ready",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-wrenbank"
+   ],
+   "date:Last call:start": "2026-12-08"
+  },
+  {
+   "url": "#lead-wrenbank-2",
+   "Lead": "Ben Busch",
+   "Role": [
+    "COO"
+   ],
+   "Bullseye": "Power",
+   "Status": "Contacted",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-wrenbank"
+   ],
+   "date:Last call:start": "2026-12-08"
+  },
+  {
+   "url": "#lead-wrenbank-3",
+   "Lead": "Jonas Sommer",
+   "Role": [
+    "CFO"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Engaged",
+   "Outcome": [
+    "Callback requested"
+   ],
+   "Company": [
+    "#acc-wrenbank"
+   ],
+   "date:Last call:start": "2026-12-04"
+  },
+  {
+   "url": "#lead-wrenbank-4",
+   "Lead": "Lukas Pohl",
+   "Role": [
+    "Head of Product"
+   ],
+   "Bullseye": "Champion",
+   "Status": "Contacted",
+   "Outcome": [],
+   "Company": [
+    "#acc-wrenbank"
+   ]
+  }
+ ]
+}

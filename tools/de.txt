@@ -1,0 +1,26 @@
+Vertriebsgebiete in Italien|eine Gebietskarte für Direktvertrieb und Partner
+Kapazitäten im neuen Werk|einen Kapazitätsplan nach Vertriebskanal
+die Auswahl weiterer Papierfabriken|eine Pilotbewertung für drei Standorte
+manuelle Auszahlungsprüfungen|eine Prüfliste für Teilauszahlungen und Erstattungen
+die Händlerauswahl|eine Margenrechnung mit Supportkosten
+regionale Speicherstandorte|eine Rentabilitätsrechnung je Region
+die Nachrüstung von Gebäuden|einen Vergleich zweier Einbauszenarien
+die Auswahl von Partnerprojekten|eine Partnerbewertung nach Einführungskosten
+die nächste Produktversion|eine Gegenüberstellung von Bestandskundenrisiken und Neugeschäft
+Miete oder Kauf|einen Mietkostenvergleich für drei Werksgrößen
+Ausgabenlimits|eine Simulation für drei Vertragsgrenzen
+schnellere Auszahlungen|eine Liquiditätsplanung nach Auszahlungstermin
+Wiederherstellungszeiten|einen Testplan für zwei Systemklassen
+Wassereinsparungen|ein Prüfprotokoll für Lecks und Fehlalarme
+strittige Rechnungen|einen Eskalationsplan für offene Streitfälle
+automatische Zugriffsprüfungen|eine Prüfliste für Standardfälle und Ausnahmen
+die Fehlererkennung|eine Testmatrix für Tempo und Genauigkeit
+Integrationskosten|eine Kostenaufteilung nach Anpassungsbedarf
+die Tarifumstellung|einen Tarifvergleich für zwei Nutzungsprofile
+Kalibrierungspreise|eine Margenrechnung für zwei Wartungsintervalle
+Servicepakete|eine Supportkostenanalyse nach Standortgröße
+die Fallprüfung|einen Vergleich von Fehlalarmen und Wartezeiten
+Teamlizenzen|einen Lizenzvergleich für zwei Nutzungsprofile
+weitere Montagestandorte|einen Vergleich der Montagezeiten je Standort
+Rechnungsoptionen|einen Ablauf für den Rechnungsabgleich
+die Platzierung der Lesegeräte|einen Aufstellplan für zwei Lagergrundrisse
